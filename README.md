@@ -1,8 +1,13 @@
 # ChimbaBench-Benchmarks
 Данная страница содержит список бенчмарков семейства ChimbaBench.
 
+## ChimbaBenchCPU [![Github Releases](https://img.shields.io/github/downloads/Shedou/ChimbaBenchCPU/total.svg)](https://github.com/Shedou/ChimbaBenchCPU/releases)
+Легковесный бенчмарк для тестирования производительности CPU, совместимый с Windows, Linux и FreeBSD.
+
+[https://github.com/Shedou/ChimbaBenchCPU](https://github.com/Shedou/ChimbaBenchCPU)
+
 ## ChimbaBenchCL [![Github Releases](https://img.shields.io/github/downloads/Shedou/ChimbaBenchCL/total.svg)](https://github.com/Shedou/ChimbaBenchCL/releases)
-Легковесный бенчмарк для тестирования производительности GPU и CPU, использующий OpenCL API и совместимый с 64-разрядными ОС Windows, Linux и FreeBSD.
+Легковесный бенчмарк для тестирования производительности GPU и CPU, использующий OpenCL API и совместимый с Windows, Linux и FreeBSD.
 
 [https://github.com/Shedou/ChimbaBenchCL](https://github.com/Shedou/ChimbaBenchCL)
 
